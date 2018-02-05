@@ -5,9 +5,14 @@ This library was made for send data without a form in HTML, mainly using POST me
 I need to send some data to another page, however the data was not in a form, but in a Javascript Array previously loaded. I could easily pass throught a simple GET method url, but as the project was getting bigger, the data volume has made the GET method impossible.
 
 ## How to Use:
-Import the file "EasySendData.js" with a "<script>" tag to create an "_EasySendData" object.
+Import the file "EasySendData.js" with a "<script>" tag to create an "_EasySendData" object. Use the create method to create a sender object.
 
 ## Methods:
+### _EasySendData methods
+* create()
+  * **Description**: create and returns a Sender Object. Use this object to use the following operations:
+
+### Sender Object
 * setMethod(_method)
   * **Description**: set the send method. 
   * **Parameter**: a string with values "GET" (_EasySendData.METHOD_GET) or "POST" (_EasySendData.METHOD_POST).
